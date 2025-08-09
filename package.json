@@ -5,9 +5,9 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "watch": "ng build --watch --configuration development",
+    "watch": "ng build --watch --configuration production",
     "test": "ng test",
-    "serve:ssr:shell": "node dist/shell/server/server.mjs"
+    "ssr": "nodemon dist/shell/server/server.mjs"
   },
   "prettier": {
     "overrides": [
@@ -30,6 +30,7 @@
     "@angular/router": "^20.1.0",
     "@angular/ssr": "^20.1.4",
     "express": "^5.1.0",
+    "nodemon": "^3.1.10",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
